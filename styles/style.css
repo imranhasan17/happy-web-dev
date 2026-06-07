@@ -1,0 +1,33 @@
+.azeret-mono-normal{
+  font-family: "Azeret Mono", monospace;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+body{
+    font-family: "Azeret Mono", monospace;
+}
+
+/* shared styles */
+.menu .btn-primary{
+    padding: 17px 24px;
+    color: #0D1321;
+    font-size: 20px;
+    font-width: 600;
+    gap: 10px;
+    opacity: 0.8;
+    border: 1px solid #0D1321;
+    border-radius: 8px;
+    cursor: pointer;
+}
+/* menu section styles */
+.menu{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px 150px;
+}
+.menu .logo{
+    font-size: 28px;
+    font-weight: 800;
+
+}
