@@ -9,7 +9,7 @@ body{
 }
 
 /* shared styles */
-.menu .btn-primary{
+.btn-primary{
     padding: 17px 24px;
     color: #0D1321;
     font-size: 20px;
@@ -30,4 +30,39 @@ body{
     font-size: 28px;
     font-weight: 800;
 
+}
+/* banner section styles */
+.banner{
+    height: 650px;
+    background: url(../assets/Hero-bg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.banner-container{
+    padding: 30px 220px;
+    text-align: center;
+    color: #0D1321;
+}
+.banner-container .banner-title{
+    margin-top: 30px;
+    font-size: 48px;
+    font-width: 800;
+    line-height: 68px;
+    
+}
+.banner-container .banner-description{
+    margin: 30px 70px;
+    font-size: 16px;
+    line-height: 26px;
+    opacity: 0.7;
+}
+.banner-container .banner-btn{
+    padding: 20px 24px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #FFFFFF;
+    background-color: #0D1321;
+    gap: 10px;
+    border-radius: 8px;
+    cursor: pointer;
 }
