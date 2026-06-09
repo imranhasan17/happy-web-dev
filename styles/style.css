@@ -137,6 +137,7 @@ body {
 .web-card .code {
     margin-right: 10px;
 }
+
 /* inspiration section styles */
 
 .inspiration {
@@ -145,8 +146,132 @@ body {
 }
 
 .inspiration-article {
-    padding: 80px 95px;
+    padding: 0px 95px;
 }
-.inspiration-video iframe{
+
+.inspiration-video iframe {
     width: 100%;
+}
+
+/* target section styles */
+.target {
+    margin: 100px 150px;
+}
+
+.target-title {
+    margin: 0px 95px 45px;
+    padding-left: 45px;
+    padding-right: 45px;
+
+}
+
+.target-skills {
+    gap: 24px;
+    display: flex;
+
+}
+
+.target-skill {
+    padding: 40px;
+    border-radius: 16px;
+    background-color: rgba(255, 76, 30, 0.05);
+    width: 33.33%;
+    color: #0D1321;
+}
+
+.target-skill .target-skill-title {
+    font-size: 24px;
+    font-width: 800;
+    line-height: 36px;
+    margin-top: 24px;
+}
+
+.target-skill .target-skill-description {
+    font-size: 16px;
+    line-height: 26px;
+    opacity: 0.7;
+}
+
+.target-skill .target-skill-text {
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 24px;
+}
+
+.target-skill .target-skill-text a {
+    color: #0D1321;
+}
+
+.color-css {
+    background-color: rgba(0, 76, 232, 0.05);
+}
+
+.color-js {
+    background-color: rgba(255, 223, 0, 0.05);
+
+}
+
+/* contact section styles */
+.contact {
+    margin: 0px 150px 50px;
+    height: 300px;
+    background: url('../assets/handshake.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    border-radius: 16px;
+}
+
+.contact-container {
+    margin: 64px 48px;
+}
+
+.contact-article {
+    margin: 0px 150px;
+    text-align: center;
+}
+
+.contact-article .contact-title {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 36px;
+    color: #FFFFFF;
+}
+
+.contact-article .contact-description {
+    font-size: 16px;
+    line-height: 26px;
+    color: #FFFFFF;
+    opacity: 0.7;
+
+}
+
+.contact-container .contact-form {
+    margin: 24px 180px 64px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.contact-container .contact-form input {
+    width: 350px;
+    height: 40px;
+    padding: 0px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.contact-container .contact-form button {
+    width: 150px;
+    height: 40px;
+    padding: 0px 30px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.5s;
 }
